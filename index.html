@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Privacy Policy for Carlos — a local-only car cost and mileage tracker."
+      content="Support & Privacy Policy for Carlos — a private car cost and budget planner with optional private Apple iCloud backup."
     />
-    <title>Carlos — Privacy Policy</title>
+    <title>Carlos — Support &amp; Privacy Policy</title>
     <style>
       :root {
         --bg: #f4f6fa;
@@ -208,23 +208,23 @@
         </div>
 
         <div data-i18n="en">
-          <h1>Privacy Policy</h1>
+          <h1>Support &amp; Privacy Policy</h1>
           <p class="lead">
-            Carlos is a local-only car cost and mileage tracker. Your data stays on
-            your device. We do not run an account system or analytics backend for
-            this app.
+            Carlos is a private car cost &amp; budget planner. Your data stays on
+            your device — with optional automatic backup to your own private
+            Apple iCloud. No Carlos account, no tracking, no ads.
           </p>
-          <p class="meta">Effective date: 9 October 2026 · App: Carlos (iOS)</p>
+          <p class="meta">Effective date: 10 December 2026 · App: Carlos (iOS)</p>
         </div>
 
         <div data-i18n="de" hidden>
-          <h1>Datenschutzerklärung</h1>
+          <h1>Support &amp; Datenschutzerklärung</h1>
           <p class="lead">
-            Carlos ist ein rein lokaler Tracker für Autokosten und Kilometerstände.
-            Deine Daten bleiben auf dem Gerät. Es gibt keinen Account und kein
-            Analytics-Backend für diese App.
+            Carlos ist ein privater Autokosten- &amp; Budgetplaner. Deine Daten
+            bleiben auf deinem Gerät — optional mit automatischem Backup in deiner
+            eigenen privaten Apple-iCloud. Kein Konto, kein Tracking, keine Werbung.
           </p>
-          <p class="meta">Gültig ab: 9. Oktober 2026 · App: Carlos (iOS)</p>
+          <p class="meta">Gültig ab: 10. Dezember 2026 · App: Carlos (iOS)</p>
         </div>
       </div>
     </header>
@@ -234,11 +234,44 @@
         <!-- English -->
         <div data-i18n="en">
           <p class="note">
-            <strong>Short version:</strong> Carlos stores vehicle, expense and
-            odometer data only on your iPhone. We do not collect it on our servers,
-            do not require sign-in, and do not use advertising or tracking SDKs.
-            Inspection reminders are optional and are scheduled on the device itself.
+            <strong>Short version:</strong> Carlos stores vehicle, expense,
+            odometer and fixed-cost data locally on your iPhone, with an optional
+            private backup to your own Apple iCloud container and manual JSON
+            backup files. We do not operate a backend server, do not require
+            sign-in, and do not use advertising or tracking SDKs.
           </p>
+
+          <section id="support-en">
+            <h2>Support &amp; FAQ</h2>
+            <p>
+              Need help with Carlos, spotted a bug, or have a feature suggestion?
+              Write to
+              <a href="mailto:carlos-car-app@proton.me">carlos-car-app@proton.me</a>
+              and we will get back to you.
+            </p>
+            <ul>
+              <li>
+                <strong>How does automatic restore work on a new iPhone?</strong>
+                With <em>Private iCloud Backup</em> enabled in Settings, Carlos
+                saves a backup snapshot in your personal Apple iCloud container.
+                After reinstalling or moving to a new iPhone, Carlos detects the
+                backup on the welcome screen and restores it with one tap.
+              </li>
+              <li>
+                <strong>How do I include depreciation in my costs?</strong>
+                Open <em>Vehicle → Edit vehicle</em> and enter both your purchase
+                price and current estimated value. In <em>Analytics</em> you can
+                also test different resale values live.
+              </li>
+              <li>
+                <strong>How do recurring fixed costs work?</strong>
+                Open <em>Expenses → Fixed costs</em> (or <em>Analytics → Budget
+                &amp; upcoming bills → Manage</em>) to add insurance, tax, garage
+                rent or leasing. Carlos books due entries automatically and
+                calculates your monthly reserve.
+              </li>
+            </ul>
+          </section>
 
           <section>
             <h2>1. Who we are</h2>
@@ -247,7 +280,7 @@
               (“the App”) handles information.
             </p>
             <p>
-              Operator / contact for privacy questions:
+              Operator / contact for privacy and support questions:
               <a href="mailto:carlos-car-app@proton.me"
                 >carlos-car-app@proton.me</a
               >.
@@ -258,24 +291,29 @@
             <h2>2. What data the App stores</h2>
             <p>
               If you use Carlos, the App may store the following on your device
-              (using on-device storage such as Apple’s local app storage / AsyncStorage):
+              (and, if enabled, in your private Apple iCloud backup container):
             </p>
             <ul>
               <li>
                 <strong>Vehicle details</strong> you enter (for example name, brand,
                 model, first registration year, purchase date, purchase price,
-                odometer at purchase, and the month and year of the next inspection)
+                estimated current value, odometer at purchase, and the month and
+                year of the next inspection)
               </li>
               <li>
                 <strong>Expenses</strong> you log (date, category, amount, optional
                 description)
               </li>
               <li>
+                <strong>Recurring fixed-cost rules</strong> you set up (category,
+                description, amount, billing interval, next due date, active state)
+              </li>
+              <li>
                 <strong>Odometer readings</strong> you log (date, kilometre value)
               </li>
               <li>
                 <strong>App preferences</strong> such as theme, language, header image
-                choice, and simple onboarding state
+                choice, forecast &amp; backup preferences, and simple onboarding state
               </li>
             </ul>
             <p>
@@ -285,17 +323,26 @@
           </section>
 
           <section>
-            <h2>3. Where the data is processed</h2>
+            <h2>3. Where the data is processed &amp; backups</h2>
             <p>
-              Processing happens <strong>on your device</strong>. The App is designed
-              as a local-only product: there is no Carlos cloud account, no Carlos
-              backend that receives your vehicle or expense data, and no automatic
-              sync to our servers.
+              Processing happens <strong>on your device</strong>. Carlos does not
+              operate a developer backend or user-account service: we never receive
+              or see your vehicle, expense, or odometer data.
             </p>
             <p>
-              Your device platform (Apple) may create system backups (for example
-              iCloud Backup) according to your device settings. Those backups are
-              controlled by you and Apple, not by a Carlos online service.
+              <strong>Optional Private iCloud Backup (iOS):</strong> If enabled in
+              <em>Settings → Backup &amp; Restore</em> (and iCloud Drive is active
+              on your device), Carlos automatically writes a JSON backup snapshot
+              into your personal Apple iCloud container (<code>iCloud.com.carlog.carlos</code>).
+              This data is stored and encrypted directly by Apple under your own
+              Apple ID and governed by Apple’s iCloud terms — we have no access to
+              it. You can disable iCloud Backup at any time in Settings. Demo data
+              is never uploaded to iCloud.
+            </p>
+            <p>
+              <strong>Manual Backup Files:</strong> You may also export or import a
+              local JSON backup file using the iOS Share Sheet and Files picker.
+              Where you store that file is entirely under your control.
             </p>
           </section>
 
@@ -315,10 +362,10 @@
           <section>
             <h2>5. Demo data</h2>
             <p>
-              Carlos may offer optional sample (“demo”) data so you can explore the
-              App. Demo data is loaded only when you choose that option. It stays on
-              your device like any other data you enter and can be removed with
-              “Delete all data” in Settings.
+              Carlos offers optional sample (“demo”) data so you can explore the
+              App. Demo data is loaded only when you choose that option, is never
+              written to iCloud Backup, and can be removed with “Delete all data”
+              in Settings.
             </p>
           </section>
 
@@ -332,10 +379,9 @@
               <li>deleting the App from your device</li>
             </ul>
             <p>
-              Because data is stored locally, deleting it on the device (or
-              uninstalling the App) removes it from that installation. If your device
-              made a system backup that still contains App data, that backup follows
-              your device/backup settings.
+              If you used Private iCloud Backup or Apple’s device iCloud Backup,
+              you can manage or delete stored iCloud data at any time in
+              <em>iOS Settings → [Your Name] → iCloud</em>.
             </p>
           </section>
 
@@ -376,11 +422,10 @@
           <section>
             <h2>9. Changes to this policy</h2>
             <p>
-              We may update this Privacy Policy if the App’s behaviour changes (for
-              example if optional cloud features, export sharing or diagnostics are
-              added later). The “Effective date” at the top will be revised when that
-              happens. Continued use of the App after an update means you should
-              review the new policy.
+              We may update this Privacy Policy if the App’s behaviour changes. The
+              “Effective date” at the top will be revised when that happens.
+              Continued use of the App after an update means you should review the
+              new policy.
             </p>
           </section>
 
@@ -399,11 +444,44 @@
         <!-- German -->
         <div data-i18n="de" hidden>
           <p class="note">
-            <strong>Kurzfassung:</strong> Carlos speichert Fahrzeug-, Ausgaben- und
-            Tachodaten nur auf deinem iPhone. Wir holen sie nicht auf unsere Server,
-            es gibt keinen Login und keine Werbe- oder Tracking-SDKs.
-            HU-Erinnerungen sind optional und werden direkt auf dem Gerät geplant.
+            <strong>Kurzfassung:</strong> Carlos speichert Fahrzeug-, Ausgaben-,
+            Tacho- und Fixkostendaten lokal auf deinem iPhone — optional mit
+            automatischem Backup in deinem eigenen privaten Apple-iCloud-Speicher
+            sowie manuellem JSON-Backup. Wir betreiben keinen Server, verlangen
+            keinen Login und nutzen keine Werbe- oder Tracking-SDKs.
           </p>
+
+          <section id="support-de">
+            <h2>Support &amp; Häufige Fragen</h2>
+            <p>
+              Fragen zu Carlos, Fehler gefunden oder Feedback? Schreib einfach an
+              <a href="mailto:carlos-car-app@proton.me">carlos-car-app@proton.me</a>.
+            </p>
+            <ul>
+              <li>
+                <strong>Wie funktioniert die Wiederherstellung auf einem neuen iPhone?</strong>
+                Wenn <em>Privates iCloud-Backup</em> in den Einstellungen aktiv ist,
+                sichert Carlos automatisch eine Kopie in deinem persönlichen
+                Apple-iCloud-Container. Nach einer Neuinstallation erkennt Carlos
+                das Backup direkt auf dem Willkommensbildschirm und stellt es per
+                Tippen wieder her.
+              </li>
+              <li>
+                <strong>Wie beziehe ich den Wertverlust mit ein?</strong>
+                Öffne <em>Fahrzeug → Fahrzeug bearbeiten</em> und trage Kaufpreis
+                sowie aktuellen Schätzwert ein. Unter <em>Auswertung → Vollkosten
+                &amp; Wertverlust</em> kannst du zusätzlich verschiedene
+                Verkaufspreise live durchspielen.
+              </li>
+              <li>
+                <strong>Wie funktionieren wiederkehrende Fixkosten?</strong>
+                Über <em>Ausgaben → Fixkosten</em> (oder <em>Auswertung → Rücklagen
+                &amp; Fälligkeiten → Verwalten</em>) legst du Versicherung, Steuer,
+                Stellplatz oder Leasing an. Carlos bucht fällige Posten automatisch
+                und berechnet deine empfohlene monatliche Rücklage.
+              </li>
+            </ul>
+          </section>
 
           <section>
             <h2>1. Verantwortliche Stelle</h2>
@@ -412,7 +490,7 @@
               <strong>Carlos</strong> („die App“) mit Informationen umgeht.
             </p>
             <p>
-              Kontakt für Datenschutzfragen:
+              Kontakt für Datenschutz- und Supportfragen:
               <a href="mailto:carlos-car-app@proton.me"
                 >carlos-car-app@proton.me</a
               >.
@@ -423,24 +501,31 @@
             <h2>2. Welche Daten die App speichert</h2>
             <p>
               Wenn du Carlos nutzt, kann die App Folgendes <strong>auf deinem
-              Gerät</strong> speichern (lokaler App-Speicher / AsyncStorage):
+              Gerät</strong> (und, sofern aktiviert, in deinem privaten
+              Apple-iCloud-Backup) speichern:
             </p>
             <ul>
               <li>
-                <strong>Fahrzeugdaten</strong>, die du eingibst (z. B. Name, Marke,
-                Modell, Erstzulassungsjahr, Kaufdatum, Kaufpreis, Tachostand beim
-                Kauf sowie Monat und Jahr der nächsten Hauptuntersuchung)
+                <strong>Fahrzeugdaten</strong>, die du eingibst (z. B. Name, Marke,
+                Modell, Erstzulassungsjahr, Kaufdatum, Kaufpreis, aktueller
+                Schätzwert, Tachostand beim Kauf sowie Monat und Jahr der nächsten
+                Hauptuntersuchung)
               </li>
               <li>
                 <strong>Ausgaben</strong>, die du erfasst (Datum, Kategorie, Betrag,
                 optionale Beschreibung)
               </li>
               <li>
+                <strong>Wiederkehrende Fixkosten-Regeln</strong> (Kategorie,
+                Beschreibung, Betrag, Intervall, nächste Fälligkeit, Aktiv-Status)
+              </li>
+              <li>
                 <strong>Kilometerstände</strong>, die du erfasst (Datum, km-Wert)
               </li>
               <li>
                 <strong>App-Einstellungen</strong> wie Design, Sprache,
-                Header-Bildauswahl und einfacher Onboarding-Status
+                Header-Bildauswahl, Prognose- &amp; Backup-Einstellungen sowie
+                einfacher Onboarding-Status
               </li>
             </ul>
             <p>
@@ -450,17 +535,29 @@
           </section>
 
           <section>
-            <h2>3. Wo die Daten verarbeitet werden</h2>
+            <h2>3. Wo die Daten verarbeitet werden &amp; Backups</h2>
             <p>
               Die Verarbeitung findet <strong>auf deinem Gerät</strong> statt. Carlos
-              ist als reine Offline-/Lokal-App gebaut: Es gibt keinen Carlos-Cloud-
-              Account und kein Carlos-Backend, das deine Fahrzeug- oder Ausgabendaten
-              empfängt, und keine automatische Synchronisation zu unseren Servern.
+              betreibt keinen Entwickler-Server und kein Benutzerkonto-System: Wir
+              erhalten und sehen deine Fahrzeug-, Ausgaben- oder Tachodaten zu
+              keinem Zeitpunkt.
             </p>
             <p>
-              Dein Gerät bzw. Apple kann je nach deinen Systemeinstellungen
-              Sicherungen anlegen (z. B. iCloud-Backup). Solche Backups steuerst du
-              und Apple — nicht ein Carlos-Online-Dienst.
+              <strong>Optionales privates iCloud-Backup (iOS):</strong> Wenn unter
+              <em>Einstellungen → Backup &amp; Wiederherstellung</em> aktiviert (und
+              iCloud Drive auf deinem Gerät eingeschaltet ist), speichert Carlos
+              automatisch eine JSON-Sicherung in deinem persönlichen
+              Apple-iCloud-Container (<code>iCloud.com.carlog.carlos</code>). Diese
+              Daten liegen direkt bei Apple unter deiner eigenen Apple-ID — wir
+              haben keinen Zugriff darauf. Du kannst das iCloud-Backup jederzeit in
+              den Einstellungen abschalten. Demodaten werden niemals in iCloud
+              gesichert.
+            </p>
+            <p>
+              <strong>Manuelle Backup-Dateien:</strong> Zusätzlich kannst du über
+              das iOS-Teilen-Menü und den Dateien-Picker jederzeit eine lokale
+              JSON-Sicherung exportieren oder wiederherstellen. Wo du diese Datei
+              ablegst, entscheidest allein du.
             </p>
           </section>
 
@@ -483,10 +580,10 @@
           <section>
             <h2>5. Demodaten</h2>
             <p>
-              Carlos kann optionale Beispieldaten („Demo“) anbieten, damit du die App
+              Carlos bietet optionale Beispieldaten („Demo“), damit du die App
               ausprobieren kannst. Demodaten werden nur geladen, wenn du das
-              ausdrücklich wählst. Sie bleiben wie alle anderen Daten auf dem Gerät und
-              lassen sich unter Einstellungen mit „Alle Daten löschen“ entfernen.
+              ausdrücklich wählst, niemals in iCloud gesichert und lassen sich unter
+              Einstellungen mit „Alle Daten löschen“ entfernen.
             </p>
           </section>
 
@@ -500,10 +597,10 @@
               <li>Löschen der App vom Gerät</li>
             </ul>
             <p>
-              Weil die Daten lokal liegen, entfernt das Löschen in der App bzw. die
-              Deinstallation die Daten dieser Installation. Enthält ein
-              System-Backup weiterhin App-Daten, richtet sich das nach deinen
-              Geräte-/Backup-Einstellungen.
+              Wenn du das private iCloud-Backup oder das iOS-Gerätebackup nutzt,
+              kannst du gespeicherte iCloud-Daten jederzeit unter
+              <em>iOS-Einstellungen → [Dein Name] → iCloud</em> verwalten oder
+              löschen.
             </p>
           </section>
 
@@ -546,8 +643,7 @@
             <h2>9. Änderungen</h2>
             <p>
               Wir können diese Datenschutzerklärung anpassen, wenn sich das Verhalten
-              der App ändert (z. B. optionale Cloud-Funktionen, Export/Teilen oder
-              Diagnostik). Das Gültigkeitsdatum oben wird dann aktualisiert. Bei
+              der App ändert. Das Gültigkeitsdatum oben wird dann aktualisiert. Bei
               weiterer Nutzung solltest du die neue Fassung lesen.
             </p>
           </section>
@@ -567,11 +663,11 @@
 
       <footer>
         <span data-i18n="en"
-          >Carlos · local-only car cost tracker ·
+          >Carlos · private car cost &amp; budget planner ·
           <a href="https://github.com/alebree/carlos-privacy">Source</a></span
         >
         <span data-i18n="de" hidden
-          >Carlos · lokaler Autokosten-Tracker ·
+          >Carlos · privater Autokosten- &amp; Budgetplaner ·
           <a href="https://github.com/alebree/carlos-privacy">Quelle</a></span
         >
       </footer>
