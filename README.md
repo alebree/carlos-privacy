@@ -1,9 +1,9 @@
-# Carlos — Privacy Policy
+# Carlos — Support & Privacy Policy
 
-Privacy policy for **Carlos**, a local-only iOS app for car costs and mileage.
+Support page and privacy policy for **Carlos**, a private iOS app for car total cost of ownership (TCO), mileage, and budget planning.
 
-**Read the policy:** [alebree.github.io/carlos-privacy](https://alebree.github.io/carlos-privacy/)
+**Read the page:** [alebree.github.io/carlos-privacy](https://alebree.github.io/carlos-privacy/)
 
-Carlos stores vehicle, expense and odometer data only on your device. There is no account, no Carlos cloud, and no advertising or analytics tracking in the current app.
+Carlos stores vehicle, expense, odometer, fixed-cost, and savings-goal data locally on your device, with optional automatic backup to your own private Apple iCloud container (`iCloud.com.carlog.carlos`) and manual JSON export/restore. There is no Carlos account, no developer server, and no advertising or tracking SDK.
 
-Contact: [carlos-car-app@proton.me](mailto:carlos-car-app@proton.me)
+Contact & support: [carlos-car-app@proton.me](mailto:carlos-car-app@proton.me)

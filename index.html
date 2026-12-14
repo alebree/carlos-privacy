@@ -214,7 +214,7 @@
             your device — with optional automatic backup to your own private
             Apple iCloud. No Carlos account, no tracking, no ads.
           </p>
-          <p class="meta">Effective date: 10 December 2026 · App: Carlos (iOS)</p>
+          <p class="meta">Effective date: 14 December 2026 · App: Carlos (iOS)</p>
         </div>
 
         <div data-i18n="de" hidden>
@@ -224,7 +224,7 @@
             bleiben auf deinem Gerät — optional mit automatischem Backup in deiner
             eigenen privaten Apple-iCloud. Kein Konto, kein Tracking, keine Werbung.
           </p>
-          <p class="meta">Gültig ab: 10. Dezember 2026 · App: Carlos (iOS)</p>
+          <p class="meta">Gültig ab: 14. Dezember 2026 · App: Carlos (iOS)</p>
         </div>
       </div>
     </header>
@@ -235,7 +235,7 @@
         <div data-i18n="en">
           <p class="note">
             <strong>Short version:</strong> Carlos stores vehicle, expense,
-            odometer and fixed-cost data locally on your iPhone, with an optional
+            odometer, fixed-cost and savings-goal data locally on your iPhone, with an optional
             private backup to your own Apple iCloud container and manual JSON
             backup files. We do not operate a backend server, do not require
             sign-in, and do not use advertising or tracking SDKs.
@@ -259,16 +259,26 @@
               </li>
               <li>
                 <strong>How do I include depreciation in my costs?</strong>
-                Open <em>Vehicle → Edit vehicle</em> and enter both your purchase
-                price and current estimated value. In <em>Analytics</em> you can
-                also test different resale values live.
+                Open <em>Garage → Edit vehicle</em> and enter both your purchase
+                price and current estimated value. In <em>Planning → True cost
+                &amp; depreciation</em> you can also test different resale values
+                live with the “What if you sold today” simulator.
               </li>
               <li>
-                <strong>How do recurring fixed costs work?</strong>
-                Open <em>Expenses → Fixed costs</em> (or <em>Analytics → Budget
-                &amp; upcoming bills → Manage</em>) to add insurance, tax, garage
-                rent or leasing. Carlos books due entries automatically and
-                calculates your monthly reserve.
+                <strong>How do recurring fixed costs and one-off goals work?</strong>
+                Open <em>Expenses → Fixed costs</em> (or <em>Planning → Budget
+                &amp; upcoming bills → Manage</em>) to add recurring bills
+                (insurance, tax, garage rent, leasing) or one-off savings goals
+                (such as new tires or a major service). Carlos posts due entries
+                automatically on their due date and calculates your recommended
+                monthly reserve.
+              </li>
+              <li>
+                <strong>How does Carlos calculate my figures?</strong>
+                Every KPI is computed live from your entries with no hidden
+                estimates. Open <em>Settings → How Carlos calculates</em> (or tap
+                the info icon in <em>Analytics</em> or <em>Planning</em>) to read
+                every formula in detail.
               </li>
             </ul>
           </section>
@@ -295,25 +305,26 @@
             </p>
             <ul>
               <li>
-                <strong>Vehicle details</strong> you enter (for example name, brand,
-                model, first registration year, purchase date, purchase price,
-                estimated current value, odometer at purchase, and the month and
-                year of the next inspection)
+                <strong>Vehicle details</strong> you enter (for example name, optional
+                license plate, brand, model, first registration year, purchase date,
+                purchase price, estimated current value, odometer at purchase, and
+                the month and year of the next inspection)
               </li>
               <li>
                 <strong>Expenses</strong> you log (date, category, amount, optional
                 description)
               </li>
               <li>
-                <strong>Recurring fixed-cost rules</strong> you set up (category,
-                description, amount, billing interval, next due date, active state)
+                <strong>Recurring fixed-cost rules &amp; one-off goals</strong> you
+                set up (category, description, amount, billing interval or one-time
+                target, next due date, active state)
               </li>
               <li>
                 <strong>Odometer readings</strong> you log (date, kilometre value)
               </li>
               <li>
-                <strong>App preferences</strong> such as theme, language, header image
-                choice, forecast &amp; backup preferences, and simple onboarding state
+                <strong>App preferences</strong> such as theme, language, forecast
+                &amp; backup preferences, and simple onboarding state
               </li>
             </ul>
             <p>
@@ -452,7 +463,7 @@
         <div data-i18n="de" hidden>
           <p class="note">
             <strong>Kurzfassung:</strong> Carlos speichert Fahrzeug-, Ausgaben-,
-            Tacho- und Fixkostendaten lokal auf deinem iPhone — optional mit
+            Tacho-, Fixkosten- und Sparzieldaten lokal auf deinem iPhone — optional mit
             automatischem Backup in deinem eigenen privaten Apple-iCloud-Speicher
             sowie manuellem JSON-Backup. Wir betreiben keinen Server, verlangen
             keinen Login und nutzen keine Werbe- oder Tracking-SDKs.
@@ -475,17 +486,27 @@
               </li>
               <li>
                 <strong>Wie beziehe ich den Wertverlust mit ein?</strong>
-                Öffne <em>Fahrzeug → Fahrzeug bearbeiten</em> und trage Kaufpreis
-                sowie aktuellen Schätzwert ein. Unter <em>Auswertung → Vollkosten
+                Öffne <em>Garage → Fahrzeug bearbeiten</em> und trage Kaufpreis
+                sowie aktuellen Schätzwert ein. Unter <em>Planung → Vollkosten
                 &amp; Wertverlust</em> kannst du zusätzlich verschiedene
-                Verkaufspreise live durchspielen.
+                Verkaufspreise live im „Was, wenn du heute verkaufst“-Simulator
+                durchspielen.
               </li>
               <li>
-                <strong>Wie funktionieren wiederkehrende Fixkosten?</strong>
-                Über <em>Ausgaben → Fixkosten</em> (oder <em>Auswertung → Rücklagen
-                &amp; Fälligkeiten → Verwalten</em>) legst du Versicherung, Steuer,
-                Stellplatz oder Leasing an. Carlos bucht fällige Posten automatisch
-                und berechnet deine empfohlene monatliche Rücklage.
+                <strong>Wie funktionieren wiederkehrende Fixkosten und einmalige Sparziele?</strong>
+                Über <em>Ausgaben → Fixkosten</em> (oder <em>Planung → Rücklagen
+                &amp; Fälligkeiten → Verwalten</em>) legst du wiederkehrende
+                Posten (Versicherung, Steuer, Stellplatz, Leasing) oder einmalige
+                Sparziele (z. B. neue Reifen, große Inspektion) an. Carlos bucht
+                fällige Einträge am Fälligkeitstag automatisch und berechnet daraus
+                deine empfohlene monatliche Rücklage.
+              </li>
+              <li>
+                <strong>Wie berechnet Carlos die Kennzahlen?</strong>
+                Alle Kennzahlen werden live aus deinen Einträgen berechnet — ohne
+                versteckte Schätzwerte. Unter <em>Einstellungen → Wie Carlos
+                rechnet</em> (oder über das Info-Symbol in <em>Auswertung</em>
+                und <em>Planung</em>) kannst du jede Formel im Detail nachlesen.
               </li>
             </ul>
           </section>
@@ -513,26 +534,26 @@
             </p>
             <ul>
               <li>
-                <strong>Fahrzeugdaten</strong>, die du eingibst (z. B. Name, Marke,
-                Modell, Erstzulassungsjahr, Kaufdatum, Kaufpreis, aktueller
-                Schätzwert, Tachostand beim Kauf sowie Monat und Jahr der nächsten
-                Hauptuntersuchung)
+                <strong>Fahrzeugdaten</strong>, die du eingibst (z. B. Name,
+                optionales Kennzeichen, Marke, Modell, Erstzulassungsjahr, Kaufdatum,
+                Kaufpreis, aktueller Schätzwert, Tachostand beim Kauf sowie Monat
+                und Jahr der nächsten Hauptuntersuchung)
               </li>
               <li>
                 <strong>Ausgaben</strong>, die du erfasst (Datum, Kategorie, Betrag,
                 optionale Beschreibung)
               </li>
               <li>
-                <strong>Wiederkehrende Fixkosten-Regeln</strong> (Kategorie,
-                Beschreibung, Betrag, Intervall, nächste Fälligkeit, Aktiv-Status)
+                <strong>Wiederkehrende Fixkosten-Regeln &amp; einmalige Sparziele</strong>
+                (Kategorie, Beschreibung, Betrag, Intervall oder Einmal-Ziel,
+                nächste Fälligkeit, Aktiv-Status)
               </li>
               <li>
                 <strong>Kilometerstände</strong>, die du erfasst (Datum, km-Wert)
               </li>
               <li>
                 <strong>App-Einstellungen</strong> wie Design, Sprache,
-                Header-Bildauswahl, Prognose- &amp; Backup-Einstellungen sowie
-                einfacher Onboarding-Status
+                Prognose- &amp; Backup-Einstellungen sowie einfacher Onboarding-Status
               </li>
             </ul>
             <p>
