@@ -235,7 +235,7 @@
         <div data-i18n="en">
           <p class="note">
             <strong>Short version:</strong> Carlos stores vehicle, expense,
-            odometer, fixed-cost and savings-goal data locally on your iPhone, with an optional
+            odometer, fixed-cost, savings-goal and service-interval data locally on your iPhone, with an optional
             private backup to your own Apple iCloud container and manual JSON
             backup files. We do not operate a backend server, do not require
             sign-in, and do not use advertising or tracking SDKs.
@@ -272,6 +272,14 @@
                 (such as new tires or a major service). Carlos posts due entries
                 automatically on their due date and calculates your recommended
                 monthly reserve.
+              </li>
+              <li>
+                <strong>How do km &amp; time service intervals work?</strong>
+                Open <em>Garage → Service &amp; maintenance → Manage</em> to load
+                standard intervals (such as oil change every 15,000 km or 12 months)
+                or add custom items. Carlos tracks them live against your odometer
+                and calendar (“whichever comes first”) and lets you mark services
+                done in one tap.
               </li>
               <li>
                 <strong>How does Carlos calculate my figures?</strong>
@@ -318,6 +326,11 @@
                 <strong>Recurring fixed-cost rules &amp; one-off goals</strong> you
                 set up (category, description, amount, billing interval or one-time
                 target, next due date, active state)
+              </li>
+              <li>
+                <strong>Service &amp; maintenance intervals</strong> you track
+                (title, mileage and/or month interval, last performed odometer
+                reading and date, active state)
               </li>
               <li>
                 <strong>Odometer readings</strong> you log (date, kilometre value)
@@ -463,7 +476,7 @@
         <div data-i18n="de" hidden>
           <p class="note">
             <strong>Kurzfassung:</strong> Carlos speichert Fahrzeug-, Ausgaben-,
-            Tacho-, Fixkosten- und Sparzieldaten lokal auf deinem iPhone — optional mit
+            Tacho-, Fixkosten-, Sparziel- und Wartungsintervalldaten lokal auf deinem iPhone — optional mit
             automatischem Backup in deinem eigenen privaten Apple-iCloud-Speicher
             sowie manuellem JSON-Backup. Wir betreiben keinen Server, verlangen
             keinen Login und nutzen keine Werbe- oder Tracking-SDKs.
@@ -500,6 +513,14 @@
                 Sparziele (z. B. neue Reifen, große Inspektion) an. Carlos bucht
                 fällige Einträge am Fälligkeitstag automatisch und berechnet daraus
                 deine empfohlene monatliche Rücklage.
+              </li>
+              <li>
+                <strong>Wie funktionieren km- &amp; Zeit-Wartungsintervalle?</strong>
+                Unter <em>Garage → Wartung &amp; Service → Verwalten</em> kannst du
+                Standard-Intervalle (z. B. Ölwechsel alle 15.000 km oder 12 Monate)
+                oder eigene Aufgaben anlegen. Carlos gleicht sie live mit deinem
+                Tachostand ab („was zuerst eintritt“) und lässt dich erledigte
+                Services per Tippen zurücksetzen.
               </li>
               <li>
                 <strong>Wie berechnet Carlos die Kennzahlen?</strong>
@@ -547,6 +568,10 @@
                 <strong>Wiederkehrende Fixkosten-Regeln &amp; einmalige Sparziele</strong>
                 (Kategorie, Beschreibung, Betrag, Intervall oder Einmal-Ziel,
                 nächste Fälligkeit, Aktiv-Status)
+              </li>
+              <li>
+                <strong>Wartungsintervalle</strong> (Bezeichnung, km- und/oder
+                Monats-Intervall, letzter Kilometerstand und Datum, Aktiv-Status)
               </li>
               <li>
                 <strong>Kilometerstände</strong>, die du erfasst (Datum, km-Wert)
